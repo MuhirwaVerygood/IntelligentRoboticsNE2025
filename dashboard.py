@@ -2,6 +2,8 @@ from flask import Flask, render_template, jsonify
 import psycopg2
 from datetime import datetime
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 DB_CONFIG = {
